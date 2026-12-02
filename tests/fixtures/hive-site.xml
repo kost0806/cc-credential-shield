@@ -1,0 +1,15 @@
+<configuration>
+  <property>
+    <name>javax.jdo.option.ConnectionUserName</name>
+    <value>hive</value>
+  </property>
+  <property>
+    <name>javax.jdo.option.ConnectionPassword</name>
+    <value>Fixture-Hive-Pass-41</value>
+    <description>password to use against metastore database</description>
+  </property>
+  <property>
+    <name>fs.s3a.secret.key</name>
+    <value>Fixture-Hive-S3-42</value>
+  </property>
+</configuration>

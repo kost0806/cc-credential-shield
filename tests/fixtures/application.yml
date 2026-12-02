@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/app
+    username: app
+    password: Fixture-Yaml-Pass-61   # rotated monthly
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: demo-client
+            client-secret: "Fixture-Yaml-Client-62"
+secrets:
+  stripe: Fixture-Yaml-Section-63
+  backup:
+    - Fixture-Yaml-List-64
+signing:
+  private-key: |
+    Fixture-Yaml-Block-65
+    Fixture-Yaml-Block-66
+server:
+  port: 8080

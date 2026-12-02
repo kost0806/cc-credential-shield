@@ -1,0 +1,14 @@
+{
+  "name": "cc-credential-shield",
+  "description": "Credential masking for Claude Code",
+  "owner": {
+    "name": "kost0806"
+  },
+  "plugins": [
+    {
+      "name": "credential-shield",
+      "source": "./",
+      "description": "Masks passwords, API keys, license keys and other credentials before Claude sees them."
+    }
+  ]
+}

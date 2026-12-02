@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: Fixture-Compose-Pass-71
+  api:
+    image: demo/api
+    environment:
+      - DB_PASSWORD=Fixture-Compose-Env-72
+      - LOG_LEVEL=info

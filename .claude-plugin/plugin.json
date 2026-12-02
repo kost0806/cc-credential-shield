@@ -1,0 +1,6 @@
+{
+  "name": "credential-shield",
+  "version": "0.1.0",
+  "description": "Masks passwords, API keys, license keys and other credentials in files and command output before Claude sees them (.env, .properties, YAML, XML, JSON, ini, source code).",
+  "keywords": ["security", "secrets", "credentials", "masking", "redaction", "dotenv", "hooks"]
+}

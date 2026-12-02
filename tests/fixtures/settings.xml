@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+  <servers>
+    <server>
+      <id>nexus-releases</id>
+      <username>deployer</username>
+      <password>Fixture-Xml-Pass-21</password>
+      <passphrase><![CDATA[Fixture-Xml-Cdata-22]]></passphrase>
+    </server>
+  </servers>
+  <profiles>
+    <profile>
+      <properties>
+        <db.password>Fixture-Xml-Prop-23</db.password>
+        <db.url>jdbc:postgresql://localhost/app</db.url>
+      </properties>
+    </profile>
+  </profiles>
+</settings>
