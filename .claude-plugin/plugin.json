@@ -1,6 +1,55 @@
 {
   "name": "credential-shield",
-  "version": "0.1.0",
-  "description": "Masks passwords, API keys, license keys and other credentials in files and command output before Claude sees them (.env, .properties, YAML, XML, JSON, ini, source code).",
-  "keywords": ["security", "secrets", "credentials", "masking", "redaction", "dotenv", "hooks"]
+  "version": "0.2.0",
+  "description": "A mod that masks passwords, API keys, license keys and other credentials before Claude reads them: tool results, attached files, hook output and prompts (.env, .properties, YAML, XML, JSON, ini, source code).",
+  "author": {
+    "name": "kost0806"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "credentials",
+    "masking",
+    "redaction",
+    "dotenv",
+    "mod"
+  ],
+  "userConfig": {
+    "placeholder": {
+      "type": "string",
+      "title": "Placeholder",
+      "description": "What a masked value is replaced with.",
+      "default": "***MASKED***"
+    },
+    "mask_prompts": {
+      "type": "boolean",
+      "title": "Mask prompts",
+      "description": "Mask credentials you type or paste into the prompt.",
+      "default": true
+    },
+    "restore_on_write": {
+      "type": "boolean",
+      "title": "Restore on write",
+      "description": "Put the real values back when Claude writes the placeholder into a file with Edit or Write.",
+      "default": true
+    },
+    "reveal_placeholders": {
+      "type": "boolean",
+      "title": "Show dummy values",
+      "description": "Leave obvious dummy values such as changeme or <your-key> visible.",
+      "default": true
+    },
+    "notify": {
+      "type": "boolean",
+      "title": "Notify",
+      "description": "Show a line on the notification bar and a status line when something was masked.",
+      "default": true
+    },
+    "extra_sensitive_keys": {
+      "type": "string",
+      "title": "Extra sensitive keys",
+      "description": "Comma-separated key words whose values are always masked (e.g. vault_role, internal_signing).",
+      "default": ""
+    }
+  }
 }
